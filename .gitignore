@@ -1,0 +1,35 @@
+# Veri icerikleri (klasor yapisi .gitkeep ile korunur)
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Model agirliklari
+models/**
+!models/.gitkeep
+
+# Sonuclar
+results/**
+!results/.gitkeep
+
+# Virtual environments
+venv_gpu/
+venv312/
+
+# Ozel notlar ve config
+CLAUDE.md
+.claude/
+RaporNotlari.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# YOLOv8
+yolov8n.pt
+yolo26n.pt
+runs/
