@@ -33,3 +33,21 @@ Thumbs.db
 yolov8n.pt
 yolo26n.pt
 runs/
+
+# Guvenlik - hassas dosyalar
+*.env
+.env.*
+*.key
+*.pem
+*.secret
+credentials.*
+config.local.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
