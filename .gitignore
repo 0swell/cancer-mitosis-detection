@@ -1,53 +1,68 @@
-# Veri icerikleri (klasor yapisi .gitkeep ile korunur)
+# ===== VERI / GORUNTU =====
 data/**
 !data/**/
 !data/**/.gitkeep
+rapor_gorselleri/
 
-# Model agirliklari
+# ===== MODEL AGIRLIKLARI =====
 models/**
 !models/.gitkeep
-
-# Sonuclar
-results/**
-!results/.gitkeep
-
-# Virtual environments
-venv_gpu/
-venv312/
-
-# Ozel notlar ve config
-CLAUDE.md
-.claude/
-RaporNotlari.txt
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# YOLOv8
 yolov8n.pt
 yolo26n.pt
 runs/
 
-# Guvenlik - hassas dosyalar
+# ===== SONUCLAR =====
+results/**
+!results/.gitkeep
+
+# ===== PDF / RAPOR =====
+*.pdf
+ProjeRaporu.pdf
+Deneme1.pdf
+
+# ===== DERS NOTLARI =====
+1-) Sağlık-Mitoz-Notlarım/
+
+# ===== PROJE NOTLARI / CONFIG =====
+CLAUDE.md
+.claude/
+RaporNotlari.txt
+
+# ===== GUVENLIK - API / CREDENTIAL =====
 *.env
 .env.*
 *.key
 *.pem
 *.secret
+*.token
 credentials.*
 config.local.*
+secrets/
 
-# IDE
+# ===== VIRTUAL ENV =====
+venv*/
+.venv/
+env/
+
+# ===== PYTHON =====
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== IDE =====
 .vscode/
 .idea/
 *.swp
 *.swo
+*.sublime-*
 
-# Logs
+# ===== LOGS =====
 *.log
