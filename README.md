@@ -1,5 +1,7 @@
 # Mitoz Tespiti - YOLOv8 Object Detection
 
+📅 **Başlangıç:** 15.03.2026 • **Bitiş:** 16.06.2026
+
 H&E boyali meme kanseri histopatoloji goruntularinde mitotik hucre tespiti.
 
 **Veri Seti:** GZMH v2 | **Model:** YOLOv8n | **GPU:** RTX 3060 6GB | **En Iyi F1:** 0.598
