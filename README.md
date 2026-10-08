@@ -140,6 +140,22 @@ Epoch 11'den sonra EMA'da NaN/Inf olustu, best.pt guncellenemedi. Cozum: `amp=Fa
 
 GZMH v2 benchmark (FoCasNet): F1 = 0.563 --> Bizim sonuc: **F1 = 0.598**
 
+### Literatur Karsilastirmasi (YOLOv8 tabanli)
+
+| Yontem | Veri Seti | F1 |
+|---|---|---|
+| JMIDS: YOLOv8 + FRF siniflandirici (iki asamali) | ICPR 2012 | 0.839 |
+| YOLOv8-m (Ensemble YOLO, ic dogrulama) | MIDOG++ / CMC / CCMCT | 0.827 |
+| YOLOv5 + YOLOv8 ensemble (MIDOG 2025 on liderlik tablosu, 5.) | MIDOG 2025 | 0.792 |
+| YOLOv8 (CNMI-YOLO makalesindeki karsilastirma modeli) | - | 0.786 |
+| CNMI-YOLO (YOLO + ConvNeXt), harici test | TUPAC (yardimci set) | 0.685 |
+| **Bizim YOLOv8n** | **GZMH v2** | **0.598** |
+| FoCasNet (GZMH referansi) | GZMH v2 | 0.563 |
+
+Not: Veri setleri ve degerlendirme yontemleri farkli oldugu icin skorlar dogrudan karsilastirilamaz. Yuksek skorlar genelde iki asamali yapilardan (YOLO aday + siniflandirici) veya buyuk model/ensemble'dan geliyor; bizim model en kucuk surum (YOLOv8n).
+
+Kaynaklar: [Ensemble YOLO](https://arxiv.org/html/2509.02957), [CNMI-YOLO](https://www.laboratoryinvestigation.org/article/S0023-6837(24)01808-7/fulltext), [JMIDS](https://jmids.avestia.com/2023/005.html)
+
 ---
 
 ## Klasor Yapisi
